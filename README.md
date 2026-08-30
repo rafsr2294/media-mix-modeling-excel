@@ -27,4 +27,4 @@ An econometric attribution and budget optimization project analyzing 200 market 
 
 ## 📁 Repository Contents
 * `Executive Dashboard.pdf`: One-page executive visual report.
-* `Advertising And Sales Data.xlsx`: Complete workbook containing exploratory analysis, regression diagnostics, and scenario modeling.
+* `Advertising And Sales Data analyzed by Rafly.xlsx`: Complete workbook containing exploratory analysis, regression diagnostics, and scenario modeling.
